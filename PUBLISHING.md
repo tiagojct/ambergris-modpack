@@ -1,6 +1,12 @@
 # Publishing Ambergris on Modrinth
 
-Status: release candidate ready. Upload and permissions are manual steps on the Modrinth website, because there is no account token here.
+Status: release candidate ready. Public repository and release are live; uploading to Modrinth and filling its permissions page are manual steps on the website.
+
+## Live links
+
+- Repository (public, MIT): https://github.com/tiagojct/ambergris-modpack (the name `ambergris` was already taken by an older archived repo)
+- Release v0.2.0: https://github.com/tiagojct/ambergris-modpack/releases/tag/v0.2.0
+- Pack page: https://inabdito.eu/games/ambergris/
 
 ## Files
 
