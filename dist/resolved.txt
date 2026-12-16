@@ -1,0 +1,70 @@
+3dskinlayers	1.12.0	release	2026-12-09	listed
+ae2	19.2.20	release	2026-11-18	listed
+appleskin	3.0.9+mc1.21	release	2026-04-01	listed
+applied-energistics-2-wireless-terminals	19.6.1	release	2026-12-13	listed
+applied-mekanistics	1.6.3	release	2025-10-12	listed
+architectury-api	13.0.12+neoforge	release	2026-11-14	listed
+balm	21.0.68+neoforge-1.21.1	release	2026-12-04	needed by crafting-tweaks
+betterf3	11.0.3	release	2024-11-04	listed
+bookshelf-lib	21.1.81	release	2026-02-10	needed by enchantment-descriptions
+carry-on	2.2.6	release	2026-07-26	listed
+cloth-config	15.0.166+neoforge	release	2026-12-13	needed by moreculling
+clumps	19.0.0.1	release	2024-08-13	listed
+comforts	9.0.5+1.21.1	release	2026-01-24	listed
+controlling	19.0.7	release	2026-11-28	listed
+crafting-tweaks	21.1.11+neoforge-1.21.1	release	2026-08-21	listed
+dynamic-fps	3.11.4	release	2026-01-29	listed
+easy-anvils	v21.1.0-1.21.1-NeoForge	release	2024-09-18	listed
+easy-magic	v21.1.4-1.21.1-NeoForge	release	2025-10-26	listed
+enchantment-descriptions	21.1.11	release	2026-08-20	listed
+entityculling	1.12.3	release	2026-12-08	listed
+explorers-compass	1.21.1-3.4.0-neoforge	release	2026-04-08	listed
+ferrite-core	7.0.3-neoforge	release	2026-01-25	listed
+guideme	21.1.22	release	2026-10-29	needed by ae2
+immediatelyfast	1.6.15+1.21.1-neoforge	release	2026-10-13	listed
+inventory-profiles-next	neoforge-1.21.1-2.2.5	release	2026-03-25	listed
+jade	15.10.6+neoforge	release	2026-08-06	listed
+jade-addons-forge	6.1.2+neoforge	release	2026-10-04	listed
+jamlib	1.3.6+1.21.1	release	2026-03-16	needed by rightclickharvest
+jei	19.76.1.484	release	2026-11-29	listed
+just-enough-resources-jer	1.6.0.57	release	2026-10-24	listed
+kotlin-for-forge	5.13.0	release	2026-11-16	needed by inventory-profiles-next
+kotlin-lang-forge	2.20.2-k2.5.0-3.0+neoforge	release	2026-12-08	needed by veinminer
+leaves-be-gone	v21.1.1-1.21.1-NeoForge	release	2026-05-04	listed
+libipn	neoforge-1.21.1-6.6.3	release	2026-03-25	needed by inventory-profiles-next
+lithium	mc1.21.1-0.15.4-neoforge	release	2026-06-27	listed
+mekanism	10.7.19.85	release	2026-04-10	listed
+mekanism-additions	10.7.19.85	release	2026-04-10	listed
+mekanism-generators	10.7.19.85	release	2026-04-10	listed
+mekanism-tools	10.7.19.85	release	2026-04-10	listed
+mezzconfig	0.7.3	beta	2026-12-09	needed by jei
+modelfix	1.21-1.10	release	2024-08-03	listed
+modernfix	5.28.0+mc1.21.1	release	2026-11-28	listed
+modular-routers	13.2.7	release	2026-10-10	listed
+moreculling	1.0.11	release	2026-11-01	listed
+mouse-tweaks	1.21-2.26.1-neoforge	release	2024-08-17	listed
+natures-compass	1.21.1-3.4.0-neoforge	release	2026-04-08	listed
+netherportalfix	21.1.1+neoforge-1.21.1	release	2024-08-13	listed
+polymorph	1.2.0+1.21.1	beta	2026-09-10	listed
+powah	6.2.10-neoforge	release	2026-04-29	listed
+prickle	21.1.11	release	2025-09-04	needed by enchantment-descriptions
+puzzles-lib	21.1.66	release	2026-10-26	needed by leaves-be-gone
+reeses-sodium-options	mc1.21.1-2.2.9+neoforge	release	2026-12-09	listed
+rightclickharvest	4.7.2+1.21.1	release	2026-11-22	listed
+searchables	1.0.2	release	2024-10-21	listed
+shulkerboxtooltip	5.1.9+1.21.1-neoforge	release	2026-03-16	listed
+sodium	mc1.21.1-0.8.15-neoforge	release	2026-12-08	listed
+sodium-dynamic-lights	2.0.1+1.21.1-neoforge	release	2026-12-14	listed
+sodium-extra	mc1.21.1-0.9.7+neoforge	release	2026-12-08	listed
+sodium-options-api	2.0.0+1.21.1-neoforge	release	2026-12-08	needed by sodium-dynamic-lights
+sophisticated-backpacks	1.21.1-3.26.27.2292	release	2026-12-11	listed
+sophisticated-core	1.21.1-1.5.49.2524	release	2026-12-09	needed by sophisticated-storage
+sophisticated-storage	1.21.1-1.6.28.2278	release	2026-12-11	listed
+torchmaster	21.1.13-release	release	2026-09-22	listed
+trashslot	21.1.11+neoforge-1.21.1	release	2026-05-29	listed
+txnilib	2.1.0+1.21.1-neoforge	release	2026-12-14	needed by sodium-dynamic-lights
+veinminer	2.14.1	release	2026-12-01	listed
+veinminer-client	2.14.1	release	2026-12-01	listed
+waystones	21.1.48+neoforge-1.21.1	release	2026-12-04	listed
+xaeros-minimap	neoforge-1.21.1-26.6.0	release	2026-10-05	listed
+xaeros-world-map	neoforge-1.21.1-1.47.0	release	2026-10-05	listed

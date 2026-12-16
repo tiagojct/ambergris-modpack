@@ -1,0 +1,12 @@
+# macOS and local working files
+.DS_Store
+.claude/
+.impeccable/
+backup/
+plan.md
+tutorial.md
+
+# Old builds; the current release is dist/ambergris-0.2.0.mrpack
+dist/*
+!dist/ambergris-0.2.0.mrpack
+!dist/resolved.txt

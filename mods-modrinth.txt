@@ -1,0 +1,67 @@
+# Modrinth slugs for the pack. One per line. Required dependencies are added by build-mrpack.py.
+# Performance
+sodium
+sodium-extra
+reeses-sodium-options
+lithium
+ferrite-core
+modernfix
+immediatelyfast
+entityculling
+moreculling
+dynamic-fps
+# Tech
+mekanism
+mekanism-generators
+ae2
+applied-mekanistics
+applied-energistics-2-wireless-terminals
+powah
+modular-routers
+# Storage and inventory
+sophisticated-storage
+sophisticated-backpacks
+inventory-profiles-next
+mouse-tweaks
+crafting-tweaks
+trashslot
+jei
+jade
+polymorph
+appleskin
+controlling
+searchables
+# Map and travel
+xaeros-minimap
+xaeros-world-map
+waystones
+# Libraries for CurseForge mods
+architectury-api
+# Leaf decay and small QoL (2026-12-16)
+leaves-be-gone
+clumps
+natures-compass
+explorers-compass
+shulkerboxtooltip
+jade-addons-forge
+just-enough-resources-jer
+rightclickharvest
+carry-on
+comforts
+torchmaster
+# Base conveniences
+easy-anvils
+easy-magic
+enchantment-descriptions
+netherportalfix
+# Client cosmetics
+modelfix
+3dskinlayers
+betterf3
+sodium-dynamic-lights
+# Tech addons
+mekanism-tools
+mekanism-additions
+# Vein mining (replaces FTB Ultimine, 2026-12-16)
+veinminer
+veinminer-client
